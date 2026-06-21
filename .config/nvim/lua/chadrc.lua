@@ -30,6 +30,9 @@ M.ui = {
     theme = "minimal",
     separator_style = "block",
   },
+  tabufline = {
+      enabled = false,
+  }
 }
 
 return M
