@@ -1,0 +1,3 @@
+[submodule ".local/lib/img2art"]
+	path = .local/lib/img2art
+	url = https://github.com/Asthestarsfalll/img2art.git
