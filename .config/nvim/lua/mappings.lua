@@ -12,10 +12,20 @@ unmap("n", "<leader>fh")
 unmap("n", "<leader>fo")
 unmap("n", "<leader>gt")
 
+-- Toggle line numbers (NvChad default)
+unmap("n", "<leader>n")
+unmap("n", "<leader>rn")
+unmap("n", "<leader>th")
+
 map("n", "<leader>fg", "<cmd>Telescope live_grep<CR>", { desc = "Live grep" })
 map("n", "<leader>ff", "<cmd>Telescope find_files<CR>", { desc = "Find files" })
 map("n", "<leader>ft", "<cmd>Telescope treesitter<CR>", { desc = "Treesitter symbols" })
-map("n", "<leader>tz", "<cmd>Telescope current_buffer_fuzzy_find<CR>", { desc = "Find in buffer" })
+map("n", "<leader>fz", "<cmd>Telescope current_buffer_fuzzy_find<CR>", { desc = "Find in buffer" })
+
+-- Conform
+map({ "n", "x" }, "<leader>fm", function()
+  require("conform").format({ timeout_ms = 1000 })
+end, { desc = "Format file (conform)" })
 
 -- Gitsigns
 map("n", "<leader>gt", "<cmd>Gitsigns toggle_current_line_blame<CR>", { noremap = true, silent = true, desc = "Show Git blame for current line" })

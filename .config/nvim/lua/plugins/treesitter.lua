@@ -5,7 +5,8 @@ return {
             ensure_installed = {
                 "lua", "vimdoc",
                 "c", "cpp", "python",
-                "cmake", "xml"
+                "cmake", "xml",
+                "markdown", "markdown_inline"
             },
         },
     },

@@ -1,18 +1,11 @@
 require "nvchad.autocmds"
 
-local autocmd = vim.api.nvim_create_autocmd
-
-autocmd("VimEnter", {
-  once = true,
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = { "NvimTree", "help", "terminal", "which_key" },
   callback = function()
-    require("custom.exporters.kitty").export()
-    require("custom.tmux.statusline").update()
-  end,
-})
-
-autocmd("VimLeavePre", {
-  once = true,
-  callback = function()
-    require("custom.exporters.kitty").export()
+    local win = vim.fn.bufwinid(0)
+    if win ~= -1 then
+      vim.wo[win].list = false
+    end
   end,
 })

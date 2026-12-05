@@ -3,10 +3,13 @@ local M = {}
 M.base46 = {
 	theme = "chocolate",
 
-	-- hl_override = {
-	-- 	Comment = { italic = true },
-	-- 	["@comment"] = { italic = true },
-	-- },
+	hl_override = {
+		NvimTreeNormal = { bg = "black" },
+		NvimTreeNormalNC = { bg = "black" },
+		NvimTreeEndOfBuffer = { bg = "black", fg = "black" },
+		NvimTreeCursorLine = { bg = "black2" },
+		NvimTreeWinSeparator = { fg = "line", bg = "black" },
+	},
 }
 
 M.nvdash = {

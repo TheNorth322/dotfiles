@@ -31,7 +31,6 @@ dofile(vim.g.base46_cache .. "statusline")
 
 require "options"
 require "autocmds"
-require("custom.base46").setup()
 
 vim.schedule(function()
   require "mappings"
